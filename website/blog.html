@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog / STTN</title>
+    <meta
+      name="description"
+      content="Plain-text writing from Signal Through the Noise."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/unbounded-900.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/kedebideri-900.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/kedebideri-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/styles.css?v=20261216-blog" />
+  </head>
+  <body data-page="blog">
+    <a class="skip" href="#main">Skip to signal</a>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="STTN, Signal Through The Noise">
+        <img class="wordmark-logo" src="assets/logo-paper.png" width="96" height="100" alt="" decoding="async" />
+        <span class="wordmark-copy">
+          <span>Signal Through The Noise</span>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="site-nav" id="nav">
+        <a href="index.html" data-nav="home">Home</a>
+        <a href="mission.html" data-nav="mission">Mission</a>
+        <a href="nights.html" data-nav="nights">Nights</a>
+        <a href="resources.html" data-nav="resources">Resources</a>
+        <a href="blog.html" data-nav="blog">Blog</a>
+        <a class="join-link" href="join.html" data-nav="join">Join</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <header class="page-hero wrap">
+        <p class="kicker">Blog</p>
+        <h1>Plain text.</h1>
+        <p class="lede">Writing, without the chrome.</p>
+      </header>
+
+      <section class="section">
+        <div class="wrap">
+          <ul class="blog-index">
+            <li>
+              <a class="blog-index-link" href="blog/anonymous.html">
+                I return from NYC to Chicago in a slight stupor
+              </a>
+              <p class="blog-byline">anonymous</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <img class="brand-mark" src="assets/mark-paper.png" width="240" height="190" alt="" decoding="async" />
+        <div class="footer-meta">
+          <p><a href="https://www.sttn.fm">www.sttn.fm</a></p>
+        </div>
+      </div>
+      <p>Local <span class="clock" data-clock></span></p>
+    </footer>
+    <script src="js/site.js?v=20261216-blog"></script>
+  </body>
+</html>
