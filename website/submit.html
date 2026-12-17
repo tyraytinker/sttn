@@ -6,13 +6,13 @@
     <title>Submit / STTN</title>
     <meta
       name="description"
-      content="Send us your thoughts. We publish almost everything."
+      content="Send us an article for the STTN blog."
     />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="fonts/unbounded-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/kedebideri-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/kedebideri-400.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="css/styles.css?v=20261119-submit" />
+    <link rel="stylesheet" href="css/styles.css?v=20261217-blog-submit" />
   </head>
   <body data-page="submit">
     <a class="skip" href="#main">Skip to signal</a>
@@ -39,9 +39,8 @@
 
     <main id="main">
       <header class="page-hero wrap">
-        <p class="kicker">Contribute</p>
-        <h1>Send something worth reading.</h1>
-        <p class="lede">Send us your thoughts. We publish almost everything.</p>
+        <p class="kicker">Submit</p>
+        <h1>Send us an article.</h1>
       </header>
 
       <section class="section">
@@ -61,8 +60,8 @@
               action="https://formspree.io/f/myeylbel"
               method="POST"
             >
-              <input type="hidden" name="_subject" value="STTN Resources · Submit" />
-              <input type="hidden" name="form" value="journalist-submit" />
+              <input type="hidden" name="_subject" value="STTN Blog · Submit" />
+              <input type="hidden" name="form" value="article-submit" />
               <input
                 class="hp"
                 type="text"
@@ -79,16 +78,23 @@
                 <label for="email">Email</label>
                 <input id="email" name="email" type="email" autocomplete="email" required />
               </div>
-              <div class="field">
-                <label for="outlet">Outlet / byline</label>
-                <input
-                  id="outlet"
-                  name="outlet"
-                  type="text"
-                  autocomplete="organization"
-                  placeholder="Independent, or where it ran"
-                />
-              </div>
+              <fieldset class="field choice-field">
+                <legend>Type</legend>
+                <div class="choice-list" role="radiogroup" aria-label="Type">
+                  <label class="choice">
+                    <input type="radio" name="type" value="Article" required />
+                    <span>Article</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="type" value="Blog" />
+                    <span>Blog</span>
+                  </label>
+                  <label class="choice">
+                    <input type="radio" name="type" value="Other" />
+                    <span>Other</span>
+                  </label>
+                </div>
+              </fieldset>
               <div class="field">
                 <label for="url">Link to the piece</label>
                 <input
@@ -104,31 +110,41 @@
                 <input id="title" name="title" type="text" maxlength="160" />
               </div>
               <div class="field">
-                <label for="blurb">Blurb or takeaway</label>
+                <label for="description">Suggested description</label>
                 <textarea
-                  id="blurb"
-                  name="blurb"
-                  rows="5"
+                  id="description"
+                  name="description"
+                  rows="4"
                   maxlength="1200"
+                  placeholder="A short description of the piece."
+                ></textarea>
+              </div>
+              <div class="field">
+                <label for="article">Full article</label>
+                <textarea
+                  id="article"
+                  name="article"
+                  rows="12"
+                  maxlength="50000"
                   minlength="20"
                   required
-                  placeholder="What should readers take away — or the short piece itself."
+                  placeholder="Paste the full piece here."
                 ></textarea>
               </div>
               <p class="form-error" data-mail-error hidden role="alert"></p>
               <button class="btn" type="submit" data-mail-submit>Send</button>
               <p class="form-note">
-                We curate by hand. A link helps; a sharp blurb is enough. Nothing posts without a human
-                read.
+                We curate by hand. A link helps; the full piece is what we need. Nothing posts without a
+                human read.
               </p>
             </form>
 
             <div class="success" data-mail-success tabindex="-1">
               <p class="kicker">Received</p>
               <h2>Thanks, <span data-mail-name>friend</span>.</h2>
-              <p class="aside-copy">We’ll read it and follow up if it lands in Resources.</p>
+              <p class="aside-copy">We’ll read it and follow up if it lands on the blog.</p>
               <p class="aside-copy">
-                <a class="btn" href="resources.html">Back to Resources</a>
+                <a class="btn" href="blog.html">Back to Blog</a>
               </p>
             </div>
           </div>
@@ -145,6 +161,6 @@
       </div>
       <p>Local <span class="clock" data-clock></span></p>
     </footer>
-    <script src="js/site.js?v=20261119-submit"></script>
+    <script src="js/site.js?v=20261217-blog-submit"></script>
   </body>
 </html>
