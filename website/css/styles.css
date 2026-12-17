@@ -781,6 +781,10 @@ a:hover {
   margin: 0.5rem 0 2rem;
 }
 
+.check-inline {
+  margin: -0.35rem 0 1.75rem;
+}
+
 .check input {
   margin-top: 0.2rem;
   accent-color: var(--paper);

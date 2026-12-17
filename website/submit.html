@@ -12,7 +12,7 @@
     <link rel="preload" href="fonts/unbounded-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/kedebideri-900.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/kedebideri-400.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="css/styles.css?v=20261217-blog-submit" />
+    <link rel="stylesheet" href="css/styles.css?v=20261217-anonymous" />
   </head>
   <body data-page="submit">
     <a class="skip" href="#main">Skip to signal</a>
@@ -78,6 +78,15 @@
                 <label for="email">Email</label>
                 <input id="email" name="email" type="email" autocomplete="email" required />
               </div>
+              <div class="check check-inline">
+                <input
+                  id="prefer-anonymous"
+                  name="prefer_anonymous"
+                  type="checkbox"
+                  value="yes"
+                />
+                <label for="prefer-anonymous">I prefer to remain anonymous</label>
+              </div>
               <fieldset class="field choice-field">
                 <legend>Type</legend>
                 <div class="choice-list" role="radiogroup" aria-label="Type">
@@ -134,8 +143,8 @@
               <p class="form-error" data-mail-error hidden role="alert"></p>
               <button class="btn" type="submit" data-mail-submit>Send</button>
               <p class="form-note">
-                We curate by hand. A link helps; the full piece is what we need. Nothing posts without a
-                human read.
+                We curate by hand. Name and email stay with us for follow-up; check anonymous if you
+                want the byline withheld. Nothing posts without a human read.
               </p>
             </form>
 
@@ -161,6 +170,6 @@
       </div>
       <p>Local <span class="clock" data-clock></span></p>
     </footer>
-    <script src="js/site.js?v=20261217-blog-submit"></script>
+    <script src="js/site.js?v=20261217-anonymous"></script>
   </body>
 </html>
