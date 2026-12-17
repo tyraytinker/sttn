@@ -702,7 +702,8 @@ a:hover {
 }
 
 .field input,
-.field textarea {
+.field textarea,
+.field select {
   width: 100%;
   border: 0;
   border-bottom: 1px solid var(--rule);
@@ -715,6 +716,47 @@ a:hover {
   outline: none;
 }
 
+.choice-field {
+  border: 0;
+  padding: 0;
+  margin: 0 0 1.6rem;
+  min-width: 0;
+}
+
+.choice-field legend {
+  margin: 0 0 0.75rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+
+.choice-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.35rem;
+}
+
+.choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  color: var(--paper);
+}
+
+.choice input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--paper);
+}
+
 .field textarea {
   resize: vertical;
   min-height: 7rem;
@@ -722,7 +764,8 @@ a:hover {
 }
 
 .field input:focus,
-.field textarea:focus {
+.field textarea:focus,
+.field select:focus {
   border-bottom-color: var(--paper);
 }
 
@@ -1021,6 +1064,10 @@ body[data-page="resources"] .page-hero {
   font-synthesis: none;
 }
 
+.blog-index-section {
+  padding-top: clamp(2.5rem, 6vw, 4rem);
+}
+
 .blog-index {
   list-style: none;
   margin: 0;
@@ -1073,6 +1120,17 @@ body[data-page="resources"] .page-hero {
   max-width: 40rem;
 }
 
+.blog-headline {
+  margin: 0;
+  max-width: 22ch;
+  font-family: var(--sans);
+  font-size: clamp(1.65rem, 4vw, 2.35rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--paper);
+}
+
 .blog-post-header .blog-byline {
   margin-top: 1rem;
   color: var(--paper);
@@ -1094,10 +1152,6 @@ body[data-page="resources"] .page-hero {
 
 .blog-body p:last-child {
   margin-bottom: 0;
-}
-
-body[data-page="blog"] .page-hero .lede {
-  max-width: 28ch;
 }
 
 .site-footer {
